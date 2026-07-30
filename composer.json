@@ -1,0 +1,36 @@
+{
+    "name": "elfaruklabs/generic-cache",
+    "description": "A lightweight file-based caching library for PHP with TTL, atomic writes, and file locking.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "cache",
+        "file-cache",
+        "php",
+        "ttl",
+        "filesystem",
+        "locking",
+        "atomic-writes",
+        "shared-hosting"
+    ],
+    "homepage": "https://github.com/ElfarukLabs/GenericCache",
+    "authors": [
+        {
+            "name": "Umar Faruk Mustapha"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ElfarukLabs/GenericCache/issues",
+        "source": "https://github.com/ElfarukLabs/GenericCache"
+    },
+    "require": {
+        "php": ">=5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "ElfarukLabs\\Cache\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

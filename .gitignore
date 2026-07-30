@@ -1,0 +1,18 @@
+# Runtime cache directories
+cache/
+
+# Vendor directory
+vendor/
+
+# Log files
+*.log
+
+# Lock files
+*.lock
+
+# Temporary cache files
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
